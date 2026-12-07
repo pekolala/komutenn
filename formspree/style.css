@@ -35,7 +35,20 @@ body {
     line-height: 1.8;
     letter-spacing: 0.03em;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
     padding: 28px 16px 64px;
+}
+
+h1, h2, h3, h4, .section-title, .hero-title, summary, dt {
+    word-break: auto-phrase;
+    line-break: strict;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+}
+
+p, li, dd, td {
+    line-break: strict;
+    overflow-wrap: break-word;
 }
 
 .page-wrap {
@@ -59,6 +72,10 @@ body {
 
 .back-link:hover {
     color: var(--wood);
+}
+
+.back-link svg {
+    flex-shrink: 0;
 }
 
 .form-container {
@@ -111,6 +128,20 @@ body {
 @media (min-width: 640px) {
     .pc-only {
         display: inline;
+    }
+}
+
+.ib {
+    display: inline-block;
+}
+
+.pc-br {
+    display: inline;
+}
+
+@media (max-width: 640px) {
+    .pc-br {
+        display: none;
     }
 }
 
@@ -286,6 +317,7 @@ button[type="submit"] {
     border: none;
     border-radius: 3px;
     cursor: pointer;
+    white-space: nowrap;
     transition: background-color 0.25s ease, transform 0.25s ease;
 }
 
@@ -329,7 +361,7 @@ button[type="submit"]:disabled {
 
 .success-content h2 {
     font-family: var(--font-serif);
-    font-size: 1.4rem;
+    font-size: clamp(1.2rem, 3.2vw, 1.4rem);
     font-weight: 500;
     margin-bottom: 12px;
     letter-spacing: 0.06em;
@@ -350,6 +382,7 @@ button[type="submit"]:disabled {
     border-radius: 3px;
     font-size: 0.9rem;
     letter-spacing: 0.08em;
+    white-space: nowrap;
     transition: background-color 0.25s ease, color 0.25s ease;
 }
 
