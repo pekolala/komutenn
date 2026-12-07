@@ -3,63 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>誠建設 | 夢を形にする、創業50年の確かな技術</title>
-    <meta name="description" content="創立50周年、地域密着。誠建設は、確かな技術力と情熱でお客様の理想の住まいを実現します。新築、リフォーム、耐震補強などお気軽にご相談ください。">
-    
+    <title>誠建設｜創業50年、地域とともに家をつくる工務店</title>
+    <meta name="description" content="創業50年、地域に根ざした工務店・誠建設。新築の注文住宅からリノベーション、耐震・断熱改修、内装・外壁リフォームまで、職人の手仕事で長く安心して暮らせる住まいをお届けします。">
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <!-- Styles -->
-    <link rel="stylesheet" href="style.css?v=1.2">
+    <link rel="stylesheet" href="style.css?v=2.0">
 </head>
 <body>
     <!-- Navigation -->
     <header class="navbar">
         <div class="container">
-            <a href="#" class="logo">
+            <a href="#home" class="logo" aria-label="誠建設 トップへ">
                 <span class="logo-text">誠建設</span>
                 <span class="logo-sub">MAKOTO CONSTRUCTION</span>
             </a>
-            <nav class="nav-links">
+            <nav class="nav-links" aria-label="メインナビゲーション">
                 <a href="#about">会社紹介</a>
-                <a href="#services">サービス</a>
+                <a href="#services">サービス内容</a>
                 <a href="#cases">施工事例</a>
                 <a href="#voices">お客様の声</a>
+                <a href="#faq">よくある質問</a>
                 <a href="#news">お知らせ</a>
                 <a href="formspree/index.html" class="cta-button nav-cta">お問い合わせ</a>
             </nav>
-            <div class="menu-toggle" id="mobile-menu">
+            <button type="button" class="menu-toggle" id="mobile-menu" aria-label="メニューを開く" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </header>
 
     <main>
         <!-- Hero Section -->
         <section id="home" class="hero">
-            <div class="hero-bg" style="background-image: url('hero3.webp');"></div>
+            <div class="hero-bg" style="background-image: url('hero3.webp');" role="img" aria-label="誠建設が手がけた住まい"></div>
             <div class="hero-content container">
+                <p class="hero-eyebrow fade-in">創業50年・地域密着の工務店</p>
                 <h1 class="hero-title fade-in">
-                    <span class="accent-text">夢を形にする</span><br class="pc-only">
-                    確かな技術と信頼
+                    手をかけ、木と向き合い、<br>
+                    永く暮らせる住まいを。
                 </h1>
                 <p class="hero-description fade-in delay-1">
-                    私たちは地域の皆様と共に歩み、創業50年を迎えました。<br class="pc-only">
-                    住まう人の想いに寄り添い、一生モノの家づくりをお手伝いします。
+                    この街で家づくりに携わり、おかげさまで50年。<br class="pc-only">
+                    ご家族の暮らしに耳を傾け、一棟一棟、誠実な手仕事でお応えします。
                 </p>
                 <div class="hero-actions fade-in delay-2">
                     <a href="#cases" class="btn btn-primary">施工事例を見る</a>
-                    <a href="formspree/index.html" class="btn btn-outline">無料相談・見積もり</a>
+                    <a href="formspree/index.html" class="btn btn-outline">無料相談・お見積もり</a>
                 </div>
             </div>
-            <div class="scroll-indictor">
+            <div class="scroll-indicator" aria-hidden="true">
                 <span>SCROLL</span>
                 <div class="line"></div>
             </div>
@@ -67,28 +69,34 @@
 
         <!-- Company Section -->
         <section id="about" class="section about">
-            <div class="container grid">
+            <div class="container about-grid">
                 <div class="about-image reveal">
-                    <img src="member.webp" alt="誠建設スタッフ一同">
-                    <div class="badge">
-                        <span class="number">50</span>
+                    <figure class="about-figure">
+                        <img src="member.webp" alt="誠建設スタッフ一同">
+                    </figure>
+                    <div class="badge" aria-label="創業50周年">
+                        <span class="badge-label">SINCE 20XX</span>
+                        <span class="number">50<small>年</small></span>
                         <span class="text">Anniversary</span>
                     </div>
                 </div>
-                <div class="about-content">
-                    <h2 class="section-title">会社紹介</h2>
-                    <p class="section-subtitle">地域に愛され、選ばれ続けて50年。</p>
-                    <p class="text">
-                        20XX年の創業以来、私たちは「住まいづくりは夢づくり」を理念に、地域密着で歩んできました。
-                        木材一筋のベテラン職人から、最新のトレンドを熟知した若手デザイナーまで、多様なプロフェッショナルが揃っています。
+                <div class="about-content reveal">
+                    <div class="section-header">
+                        <span class="section-eyebrow">ABOUT US</span>
+                        <h2 class="section-title">会社紹介</h2>
+                        <p class="section-lead">地域の暮らしを見つめ続けて、50年。</p>
+                    </div>
+                    <p class="body-text">
+                        20XX年の創業以来、私たちは地域に根ざした工務店として、一軒一軒の住まいと丁寧に向き合ってきました。
+                        木の癖や性質を知り尽くしたベテランの大工から、現代の暮らしに合う間取りを考える若手設計士まで、それぞれの強みを持ち寄り、建てたあとも気軽に相談できる関係づくりを大切にしています。
                     </p>
-                    <div class="ceo-message mt-4">
+                    <div class="ceo-message">
                         <div class="ceo-photo">
-                            <img src="shacho.webp" alt="代表者">
+                            <img src="shacho.webp" alt="代表取締役社長 誠 一郎">
                         </div>
                         <div class="ceo-text">
-                            <blockquote>「お客様の笑顔のために、妥協のない仕事を。」</blockquote>
-                            <p class="name">代表取締役社長 誠 一郎</p>
+                            <blockquote>「図面どおりに建てるだけでなく、暮らしてからの心地よさまで責任を持つ。それが私たちの仕事です。」</blockquote>
+                            <p class="name">代表取締役社長<span>誠 一郎</span></p>
                         </div>
                     </div>
                 </div>
@@ -96,33 +104,54 @@
         </section>
 
         <!-- Services Section -->
-        <section id="services" class="section bg-light services">
+        <section id="services" class="section bg-sand services">
             <div class="container">
                 <div class="section-header text-center">
+                    <span class="section-eyebrow">SERVICES</span>
                     <h2 class="section-title">サービス内容</h2>
-                    <p class="section-subtitle">あらゆる住まいの悩みに、専門技術で応えます。</p>
+                    <p class="section-subtitle">新築から小さな修繕まで、住まいのことなら幅広くお任せください。</p>
                 </div>
-                <div class="services-grid mt-5">
-                    <div class="service-card reveal">
-                        <img src="new_home.webp" alt="注文住宅・新築" class="service-img">
-                        <h3>注文住宅・新築</h3>
-                        <p>土地探しから設計、施工まで一貫サポート。理想の暮らしをゼロから形にします。</p>
-                    </div>
-                    <div class="service-card reveal" style="transition-delay: 0.1s;">
-                        <img src="renovation.webp" alt="リノベーション" class="service-img">
-                        <h3>リノベーション</h3>
-                        <p>家族の成長に合わせた間取り変更や、古民家再生など、建物の価値を再生させます。</p>
-                    </div>
-                    <div class="service-card reveal" style="transition-delay: 0.2s;">
-                        <img src="taisin.webp" alt="耐震・断熱補強" class="service-img">
-                        <h3>耐震・断熱補強</h3>
-                        <p>今の家をもっと安全に、もっと快適に。最新の基準に合わせた性能向上をご提案します。</p>
-                    </div>
-                    <div class="service-card reveal" style="transition-delay: 0.3s;">
-                        <img src="kitchen.webp" alt="内装・外壁リフォーム" class="service-img">
-                        <h3>内装・外壁リフォーム</h3>
-                        <p>キッチン、浴室の水回りから、屋根・外壁塗装まで、住まいの美観と耐久性を守ります。</p>
-                    </div>
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="service-img-wrap">
+                            <img src="new_home.webp" alt="注文住宅・新築" class="service-img">
+                            <span class="service-num">01</span>
+                        </div>
+                        <div class="service-body">
+                            <h3>注文住宅・新築</h3>
+                            <p>土地探しのご相談から設計、施工まで一貫してお手伝いします。ご家族の生活動線や将来の変化も見据え、無理のない住まいをかたちにします。</p>
+                        </div>
+                    </article>
+                    <article class="service-card reveal" style="transition-delay: 0.08s;">
+                        <div class="service-img-wrap">
+                            <img src="renovation.webp" alt="リノベーション" class="service-img">
+                            <span class="service-num">02</span>
+                        </div>
+                        <div class="service-body">
+                            <h3>リノベーション</h3>
+                            <p>ご家族の成長に合わせた間取り変更や、古民家・中古住宅の再生など。今ある建物の良さを活かしながら、暮らしやすく整えます。</p>
+                        </div>
+                    </article>
+                    <article class="service-card reveal" style="transition-delay: 0.16s;">
+                        <div class="service-img-wrap">
+                            <img src="taisin.webp" alt="耐震・断熱補強" class="service-img">
+                            <span class="service-num">03</span>
+                        </div>
+                        <div class="service-body">
+                            <h3>耐震・断熱補強</h3>
+                            <p>今のお住まいをより安全に、夏涼しく冬暖かい空間へ。目に見えない構造や断熱の診断から、最新の基準に沿った補強工事まで丁寧に行います。</p>
+                        </div>
+                    </article>
+                    <article class="service-card reveal" style="transition-delay: 0.24s;">
+                        <div class="service-img-wrap">
+                            <img src="kitchen.webp" alt="内装・外壁リフォーム" class="service-img">
+                            <span class="service-num">04</span>
+                        </div>
+                        <div class="service-body">
+                            <h3>内装・外壁リフォーム</h3>
+                            <p>キッチンや浴室といった水回りの交換から、屋根・外壁の塗装や張り替えまで。日々の暮らしやすさと建物の耐久性を守ります。</p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -130,82 +159,167 @@
         <!-- Case Studies Section -->
         <section id="cases" class="section cases">
             <div class="container">
-                <div class="section-header flex justify-between align-end">
+                <div class="section-header section-header-row">
                     <div>
+                        <span class="section-eyebrow eyebrow-light">WORKS</span>
                         <h2 class="section-title text-white">施工事例</h2>
-                        <p class="section-subtitle text-white">私たちが手掛けてきた、誇れる実績。</p>
+                        <p class="section-subtitle text-muted-light">私たちが携わってきた現場の記録をご紹介します。</p>
                     </div>
-                    <a href="#" class="btn btn-link">全ての事例を見る →</a>
+                    <a href="formspree/index.html" class="btn-link">
+                        <span>施工事例・資料について相談する</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m13 6 6 6-6 6"></path>
+                        </svg>
+                    </a>
                 </div>
-                <div class="cases-carousel mt-5">
-                    <div class="case-item reveal">
+                <div class="cases-featured">
+                    <article class="case-item reveal">
                         <div class="case-img">
-                            <img src="sekou-69da06c2c8f54.webp" alt="施工風景">
+                            <img src="sekou-69da06c2c8f54.webp" alt="職人の技が光る上棟の現場風景">
                             <div class="case-overlay">
                                 <span>現場のこだわり</span>
                             </div>
                         </div>
                         <div class="case-info">
-                            <h3>職人の技が光る、上棟の瞬間</h3>
-                            <p>伝統工法と最新技術の融合。細部まで妥協しません。</p>
+                            <span class="case-tag">新築・木造軸組</span>
+                            <h3>職人の手が息づく、上棟の瞬間</h3>
+                            <p>
+                                在来工法の確かな木組みと、現代の耐震・断熱性能を両立させる住まいづくり。
+                                完成後には見えなくなる柱や梁の納まりまで、大工が一つひとつ確かめながら丁寧に組み上げていきます。
+                            </p>
                         </div>
-                    </div>
-                    <!-- Other cases would go here -->
+                    </article>
                 </div>
             </div>
         </section>
 
         <!-- Voices Section -->
-        <section id="voices" class="section bg-white voices">
-            <div class="container">
-                <h2 class="section-title text-center">お客様の声</h2>
-                <div class="voices-grid mt-5">
-                    <div class="voice-card">
-                        <div class="stars">★★★★★</div>
-                        <p class="comment">「誠建設さんに頼んで本当に良かったです。こちらのわがままな要望にも親身になって対応してくださり、想像以上のマイホームが完成しました。」</p>
+        <section id="voices" class="section bg-base voices">
+            <div class="container narrower">
+                <div class="section-header text-center">
+                    <span class="section-eyebrow">VOICE</span>
+                    <h2 class="section-title">お客様の声</h2>
+                    <p class="section-subtitle">住まいをお引き渡ししたご家族からの声をご紹介します。</p>
+                </div>
+                <div class="voices-grid">
+                    <article class="voice-card reveal">
+                        <div class="voice-meta">
+                            <div class="stars" aria-label="5段階中5の評価">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5 14.9 8.4l6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/></svg>
+                            </div>
+                            <span class="voice-category">新築注文住宅</span>
+                        </div>
+                        <p class="comment">「誠建設さんにお願いして本当に良かったです。こちらの細かな要望にも親身になって耳を傾けてくださり、家族みんなが心地よく過ごせるマイホームが完成しました。」</p>
                         <div class="user-info">
-                            <div class="user-avatar">🏠</div>
-                            <div>
+                            <div class="user-avatar" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 10.5 12 3l9 7.5"></path>
+                                    <path d="M5 9.5V20h14V9.5"></path>
+                                    <path d="M9.5 20v-6h5v6"></path>
+                                </svg>
+                            </div>
+                            <div class="user-detail">
                                 <strong>T様邸（東京都世田谷区）</strong>
                                 <span>新築注文住宅</span>
                             </div>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
 
         <!-- Q&A Section -->
-        <section id="faq" class="section bg-light faq">
+        <section id="faq" class="section bg-sand faq">
             <div class="container narrower">
-                <h2 class="section-title text-center">よくある質問</h2>
-                <div class="faq-list mt-5">
+                <div class="section-header text-center">
+                    <span class="section-eyebrow">FAQ</span>
+                    <h2 class="section-title">よくある質問</h2>
+                    <p class="section-subtitle">家づくりやリフォームをご検討中の方から多く寄せられるご質問です。</p>
+                </div>
+                <div class="faq-list">
                     <details class="faq-item">
-                        <summary>相談や見積もりは無料ですか？</summary>
-                        <div class="faq-content">はい、ご相談からプラン提案、概算見積もりまでは無料で承っております。まずはお気軽にお問い合わせください。</div>
+                        <summary>
+                            <span class="faq-q">Q</span>
+                            <span class="faq-question-text">相談や見積もりは無料ですか？</span>
+                        </summary>
+                        <div class="faq-content">
+                            はい、ご相談からプランのご提案、概算のお見積もりまで無料で承っております。まだ具体的な計画が固まっていない段階でも、どうぞお気軽にお問い合わせください。
+                        </div>
                     </details>
                     <details class="faq-item">
-                        <summary>ローンについての相談も可能ですか？</summary>
-                        <div class="faq-content">もちろんです。提携銀行のご紹介や、資金計画のアドバイスも専門スタッフが行います。</div>
+                        <summary>
+                            <span class="faq-q">Q</span>
+                            <span class="faq-question-text">ローンについての相談も可能ですか？</span>
+                        </summary>
+                        <div class="faq-content">
+                            はい、承っております。提携金融機関のご紹介や、無理のない資金計画のアドバイスも担当スタッフが分かりやすくご案内いたします。
+                        </div>
                     </details>
                 </div>
             </div>
         </section>
 
         <!-- News Section -->
-        <section id="news" class="section news">
-            <div class="container">
-                <h2 class="section-title">お知らせ</h2>
-                <div class="news-list mt-4">
-                    <a href="#" class="news-item">
-                        <span class="date">2026.04.10</span>
+        <section id="news" class="section bg-base news">
+            <div class="container narrower">
+                <div class="section-header">
+                    <span class="section-eyebrow">NEWS</span>
+                    <h2 class="section-title">お知らせ</h2>
+                </div>
+                <div class="news-list">
+                    <a href="formspree/index.html" class="news-item">
+                        <time class="date" datetime="2026-04-10">2026.04.10</time>
                         <span class="label">イベント</span>
                         <span class="title">【4/20-21】完成見学会を世田谷区にて開催いたします</span>
+                        <svg class="news-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m13 6 6 6-6 6"></path>
+                        </svg>
                     </a>
-                    <a href="#" class="news-item">
-                        <span class="date">2026.04.01</span>
+                    <a href="formspree/index.html" class="news-item">
+                        <time class="date" datetime="2026-04-01">2026.04.01</time>
                         <span class="label">ブログ</span>
                         <span class="title">春のメンテナンスアドバイス：外壁のチェックポイント</span>
+                        <svg class="news-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m13 6 6 6-6 6"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Band -->
+        <section class="section contact-band" aria-label="お問い合わせ案内">
+            <div class="container narrower text-center">
+                <span class="section-eyebrow">CONTACT</span>
+                <h2 class="section-title">住まいのご相談、お気軽にお寄せください。</h2>
+                <p class="contact-band-text">
+                    新築やリノベーションのご相談から、ちょっとした修繕のお見積もりまで。<br class="pc-only">
+                    しつこい営業はいたしませんので、まずはお話を聞かせてください。
+                </p>
+                <div class="contact-band-actions">
+                    <a href="tel:03-XXXX-XXXX" class="contact-tel-box">
+                        <span class="contact-tel-label">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            お電話でのご相談
+                        </span>
+                        <span class="contact-tel-number">03-XXXX-XXXX</span>
+                        <span class="contact-tel-hours">受付時間 9:00〜18:00</span>
+                    </a>
+                    <a href="formspree/index.html" class="btn btn-primary contact-form-btn">
+                        <span>無料相談・お見積もりフォーム</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m13 6 6 6-6 6"></path>
+                        </svg>
                     </a>
                 </div>
             </div>
@@ -214,28 +328,49 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container grid">
+        <div class="container footer-grid">
             <div class="footer-info">
-                <h3>誠建設</h3>
-                <p>〒XXX-XXXX 東京都XX区XX 1-2-3</p>
-                <p>TEL: 03-XXXX-XXXX（受付時間 9:00〜18:00）</p>
+                <a href="#home" class="footer-logo">
+                    <span class="footer-logo-text">誠建設</span>
+                    <span class="footer-logo-sub">MAKOTO CONSTRUCTION</span>
+                </a>
+                <address class="footer-address">
+                    <p>〒XXX-XXXX 東京都XX区XX 1-2-3</p>
+                    <p>TEL：<a href="tel:03-XXXX-XXXX">03-XXXX-XXXX</a>（受付時間 9:00〜18:00）</p>
+                </address>
             </div>
-            <nav class="footer-nav">
+            <nav class="footer-nav" aria-label="フッターナビゲーション">
                 <a href="#about">会社紹介</a>
                 <a href="#services">サービス内容</a>
                 <a href="#cases">施工事例</a>
+                <a href="#voices">お客様の声</a>
+                <a href="#faq">よくある質問</a>
+                <a href="#news">お知らせ</a>
                 <a href="formspree/index.html">お問い合わせ</a>
             </nav>
         </div>
-        <div class="footer-bottom text-center">
-            <p>&copy; 2026 MAKOTO CONSTRUCTION. All Rights Reserved.</p>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 MAKOTO CONSTRUCTION. All Rights Reserved.</p>
+            </div>
         </div>
     </footer>
 
     <!-- Fixed CTA for Mobile -->
-    <div class="mobile-cta">
-        <a href="tel:03-XXXX-XXXX" class="cta-tel">電話相談</a>
-        <a href="formspree/index.html" class="cta-form">お問い合わせ</a>
+    <div class="mobile-cta" role="region" aria-label="クイックお問い合わせ">
+        <a href="tel:03-XXXX-XXXX" class="cta-tel">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>電話相談</span>
+        </a>
+        <a href="formspree/index.html" class="cta-form">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>お問い合わせ</span>
+        </a>
     </div>
 
     <!-- Scripts -->
